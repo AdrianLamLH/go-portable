@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-11-27T17:50:21.198Z",
+  "updatedAt": "2026-12-02T05:24:14.902Z",
   "topTracks": [
-    {
-      "id": "0k66KVUV7hzKPsemb6Wmf5",
-      "uri": "spotify:track:0k66KVUV7hzKPsemb6Wmf5",
-      "name": "how to make your love (stay)",
-      "artist": "untitled (halo)"
-    },
-    {
-      "id": "0xfm4gjGatVXEy2uuXda9W",
-      "uri": "spotify:track:0xfm4gjGatVXEy2uuXda9W",
-      "name": "Changes",
-      "artist": "Alex Amen"
-    },
-    {
-      "id": "2qUz7lMpIegCFos7LjxQWn",
-      "uri": "spotify:track:2qUz7lMpIegCFos7LjxQWn",
-      "name": "I Don't Mind",
-      "artist": "Jhené Aiko"
-    },
-    {
-      "id": "4kMLG7mrBKm2tbX7rDHnVJ",
-      "uri": "spotify:track:4kMLG7mrBKm2tbX7rDHnVJ",
-      "name": "Trucker's Atlas",
-      "artist": "Sun Kil Moon"
-    },
-    {
-      "id": "2jsqoaZJqHF1t25vVuONHn",
-      "uri": "spotify:track:2jsqoaZJqHF1t25vVuONHn",
-      "name": "Cross The Street",
-      "artist": "Junior Varsity"
-    },
     {
       "id": "3MshXF4YQRoFw82plcsUge",
       "uri": "spotify:track:3MshXF4YQRoFw82plcsUge",
@@ -44,22 +14,52 @@
       "artist": "Foo Fighters"
     },
     {
+      "id": "0k66KVUV7hzKPsemb6Wmf5",
+      "uri": "spotify:track:0k66KVUV7hzKPsemb6Wmf5",
+      "name": "how to make your love (stay)",
+      "artist": "untitled (halo)"
+    },
+    {
+      "id": "0xfm4gjGatVXEy2uuXda9W",
+      "uri": "spotify:track:0xfm4gjGatVXEy2uuXda9W",
+      "name": "Changes",
+      "artist": "Alex Amen"
+    },
+    {
+      "id": "0AYECTSiSlE8sQtGKypxx2",
+      "uri": "spotify:track:0AYECTSiSlE8sQtGKypxx2",
+      "name": "Clementine",
+      "artist": "Elliott Smith"
+    },
+    {
+      "id": "4kMLG7mrBKm2tbX7rDHnVJ",
+      "uri": "spotify:track:4kMLG7mrBKm2tbX7rDHnVJ",
+      "name": "Trucker's Atlas",
+      "artist": "Sun Kil Moon"
+    },
+    {
+      "id": "6zV8IpLvw0tkRSVCFQJB1y",
+      "uri": "spotify:track:6zV8IpLvw0tkRSVCFQJB1y",
+      "name": "You've Got a Friend - 2019 Remaster",
+      "artist": "James Taylor"
+    },
+    {
+      "id": "7FKlskl1w198kcL3urv4XW",
+      "uri": "spotify:track:7FKlskl1w198kcL3urv4XW",
+      "name": "Neverrr Everrr",
+      "artist": "villagerrr, Merce Lemon"
+    },
+    {
+      "id": "2jsqoaZJqHF1t25vVuONHn",
+      "uri": "spotify:track:2jsqoaZJqHF1t25vVuONHn",
+      "name": "Cross The Street",
+      "artist": "Junior Varsity"
+    },
+    {
       "id": "1LEfQ06PTdD4F6SZ8fufKb",
       "uri": "spotify:track:1LEfQ06PTdD4F6SZ8fufKb",
       "name": "Car Ride",
       "artist": "Yana"
-    },
-    {
-      "id": "1WsRuvitfegWXQJKRgRZrj",
-      "uri": "spotify:track:1WsRuvitfegWXQJKRgRZrj",
-      "name": "Coming Back (feat. Mac Miller)",
-      "artist": "Domo Genesis, Mac Miller"
-    },
-    {
-      "id": "2w369qvVEEDiXdVrA4dnF0",
-      "uri": "spotify:track:2w369qvVEEDiXdVrA4dnF0",
-      "name": "What if I miss you for the rest of my life? - Live in the Studio",
-      "artist": "Janine Berdin"
     }
   ]
 }
