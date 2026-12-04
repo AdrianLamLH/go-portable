@@ -1,11 +1,17 @@
 {
-  "updatedAt": "2026-12-03T09:49:15.381Z",
+  "updatedAt": "2026-12-04T16:38:58.480Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
       "uri": "spotify:track:3MshXF4YQRoFw82plcsUge",
       "name": "Steal Away",
       "artist": "Robbie Dupree"
+    },
+    {
+      "id": "3h7YuJtnEZbI9WtUVgogAu",
+      "uri": "spotify:track:3h7YuJtnEZbI9WtUVgogAu",
+      "name": "Twiggy",
+      "artist": "Remi Wolf"
     },
     {
       "id": "6zV8IpLvw0tkRSVCFQJB1y",
@@ -44,22 +50,16 @@
       "artist": "villagerrr, Merce Lemon"
     },
     {
+      "id": "0j0Xae7CpwZHoC1QFhIpFb",
+      "uri": "spotify:track:0j0Xae7CpwZHoC1QFhIpFb",
+      "name": "Bottle",
+      "artist": "Remi Wolf"
+    },
+    {
       "id": "0xfm4gjGatVXEy2uuXda9W",
       "uri": "spotify:track:0xfm4gjGatVXEy2uuXda9W",
       "name": "Changes",
       "artist": "Alex Amen"
-    },
-    {
-      "id": "2jsqoaZJqHF1t25vVuONHn",
-      "uri": "spotify:track:2jsqoaZJqHF1t25vVuONHn",
-      "name": "Cross The Street",
-      "artist": "Junior Varsity"
-    },
-    {
-      "id": "1LEfQ06PTdD4F6SZ8fufKb",
-      "uri": "spotify:track:1LEfQ06PTdD4F6SZ8fufKb",
-      "name": "Car Ride",
-      "artist": "Yana"
     }
   ]
 }
