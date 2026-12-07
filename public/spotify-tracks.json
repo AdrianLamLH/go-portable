@@ -1,11 +1,17 @@
 {
-  "updatedAt": "2026-12-06T16:48:59.584Z",
+  "updatedAt": "2026-12-07T21:25:01.074Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
       "uri": "spotify:track:3MshXF4YQRoFw82plcsUge",
       "name": "Steal Away",
       "artist": "Robbie Dupree"
+    },
+    {
+      "id": "6zV8IpLvw0tkRSVCFQJB1y",
+      "uri": "spotify:track:6zV8IpLvw0tkRSVCFQJB1y",
+      "name": "You've Got a Friend - 2019 Remaster",
+      "artist": "James Taylor"
     },
     {
       "id": "7x8dCjCr0x6x2lXKujYD34",
@@ -20,16 +26,16 @@
       "artist": "Remi Wolf"
     },
     {
-      "id": "6zV8IpLvw0tkRSVCFQJB1y",
-      "uri": "spotify:track:6zV8IpLvw0tkRSVCFQJB1y",
-      "name": "You've Got a Friend - 2019 Remaster",
-      "artist": "James Taylor"
-    },
-    {
       "id": "4KROoGIaPaR1pBHPnR3bwC",
       "uri": "spotify:track:4KROoGIaPaR1pBHPnR3bwC",
       "name": "Pink Moon",
       "artist": "Nick Drake"
+    },
+    {
+      "id": "4kMLG7mrBKm2tbX7rDHnVJ",
+      "uri": "spotify:track:4kMLG7mrBKm2tbX7rDHnVJ",
+      "name": "Trucker's Atlas",
+      "artist": "Sun Kil Moon"
     },
     {
       "id": "0AYECTSiSlE8sQtGKypxx2",
@@ -48,12 +54,6 @@
       "uri": "spotify:track:0k66KVUV7hzKPsemb6Wmf5",
       "name": "how to make your love (stay)",
       "artist": "untitled (halo)"
-    },
-    {
-      "id": "4kMLG7mrBKm2tbX7rDHnVJ",
-      "uri": "spotify:track:4kMLG7mrBKm2tbX7rDHnVJ",
-      "name": "Trucker's Atlas",
-      "artist": "Sun Kil Moon"
     },
     {
       "id": "0xfm4gjGatVXEy2uuXda9W",
