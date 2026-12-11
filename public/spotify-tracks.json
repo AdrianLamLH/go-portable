@@ -1,11 +1,17 @@
 {
-  "updatedAt": "2026-12-09T23:04:52.315Z",
+  "updatedAt": "2026-12-11T01:06:36.403Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
       "uri": "spotify:track:3MshXF4YQRoFw82plcsUge",
       "name": "Steal Away",
       "artist": "Robbie Dupree"
+    },
+    {
+      "id": "0AYECTSiSlE8sQtGKypxx2",
+      "uri": "spotify:track:0AYECTSiSlE8sQtGKypxx2",
+      "name": "Clementine",
+      "artist": "Elliott Smith"
     },
     {
       "id": "6zV8IpLvw0tkRSVCFQJB1y",
@@ -26,12 +32,6 @@
       "artist": "Remi Wolf"
     },
     {
-      "id": "0AYECTSiSlE8sQtGKypxx2",
-      "uri": "spotify:track:0AYECTSiSlE8sQtGKypxx2",
-      "name": "Clementine",
-      "artist": "Elliott Smith"
-    },
-    {
       "id": "4KROoGIaPaR1pBHPnR3bwC",
       "uri": "spotify:track:4KROoGIaPaR1pBHPnR3bwC",
       "name": "Pink Moon",
@@ -44,16 +44,16 @@
       "artist": "Sun Kil Moon"
     },
     {
-      "id": "7FKlskl1w198kcL3urv4XW",
-      "uri": "spotify:track:7FKlskl1w198kcL3urv4XW",
-      "name": "Neverrr Everrr",
-      "artist": "villagerrr, Merce Lemon"
-    },
-    {
       "id": "2zCA6qiFmcRq36UsDz5Wmq",
       "uri": "spotify:track:2zCA6qiFmcRq36UsDz5Wmq",
       "name": "Leave This Moment (feat. Malcolm Todd)",
       "artist": "Don Toliver, Malcolm Todd"
+    },
+    {
+      "id": "7FKlskl1w198kcL3urv4XW",
+      "uri": "spotify:track:7FKlskl1w198kcL3urv4XW",
+      "name": "Neverrr Everrr",
+      "artist": "villagerrr, Merce Lemon"
     },
     {
       "id": "0k66KVUV7hzKPsemb6Wmf5",
