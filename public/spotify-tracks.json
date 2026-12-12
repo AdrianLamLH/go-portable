@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:06:36.403Z",
+  "updatedAt": "2026-12-12T01:09:57.848Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
@@ -20,12 +20,6 @@
       "artist": "James Taylor"
     },
     {
-      "id": "7x8dCjCr0x6x2lXKujYD34",
-      "uri": "spotify:track:7x8dCjCr0x6x2lXKujYD34",
-      "name": "The Pretender",
-      "artist": "Foo Fighters"
-    },
-    {
       "id": "3h7YuJtnEZbI9WtUVgogAu",
       "uri": "spotify:track:3h7YuJtnEZbI9WtUVgogAu",
       "name": "Twiggy",
@@ -36,6 +30,12 @@
       "uri": "spotify:track:4KROoGIaPaR1pBHPnR3bwC",
       "name": "Pink Moon",
       "artist": "Nick Drake"
+    },
+    {
+      "id": "7x8dCjCr0x6x2lXKujYD34",
+      "uri": "spotify:track:7x8dCjCr0x6x2lXKujYD34",
+      "name": "The Pretender",
+      "artist": "Foo Fighters"
     },
     {
       "id": "4kMLG7mrBKm2tbX7rDHnVJ",
@@ -50,16 +50,16 @@
       "artist": "Don Toliver, Malcolm Todd"
     },
     {
-      "id": "7FKlskl1w198kcL3urv4XW",
-      "uri": "spotify:track:7FKlskl1w198kcL3urv4XW",
-      "name": "Neverrr Everrr",
-      "artist": "villagerrr, Merce Lemon"
+      "id": "3mprRuqiYlOhhVJVdS7gzo",
+      "uri": "spotify:track:3mprRuqiYlOhhVJVdS7gzo",
+      "name": "Northern & Roozy",
+      "artist": "The Purist, Action Bronson"
     },
     {
-      "id": "0k66KVUV7hzKPsemb6Wmf5",
-      "uri": "spotify:track:0k66KVUV7hzKPsemb6Wmf5",
-      "name": "how to make your love (stay)",
-      "artist": "untitled (halo)"
+      "id": "6fL8iaSdwmSTQiUv9K6L4h",
+      "uri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
+      "name": "Faneto",
+      "artist": "Chief Keef"
     }
   ]
 }
