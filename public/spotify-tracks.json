@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:09:57.848Z",
+  "updatedAt": "2026-12-12T23:41:51.470Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
@@ -14,16 +14,16 @@
       "artist": "Elliott Smith"
     },
     {
-      "id": "6zV8IpLvw0tkRSVCFQJB1y",
-      "uri": "spotify:track:6zV8IpLvw0tkRSVCFQJB1y",
-      "name": "You've Got a Friend - 2019 Remaster",
-      "artist": "James Taylor"
-    },
-    {
       "id": "3h7YuJtnEZbI9WtUVgogAu",
       "uri": "spotify:track:3h7YuJtnEZbI9WtUVgogAu",
       "name": "Twiggy",
       "artist": "Remi Wolf"
+    },
+    {
+      "id": "6zV8IpLvw0tkRSVCFQJB1y",
+      "uri": "spotify:track:6zV8IpLvw0tkRSVCFQJB1y",
+      "name": "You've Got a Friend - 2019 Remaster",
+      "artist": "James Taylor"
     },
     {
       "id": "4KROoGIaPaR1pBHPnR3bwC",
