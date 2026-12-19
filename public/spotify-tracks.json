@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:28:29.630Z",
+  "updatedAt": "2026-12-19T13:51:39.470Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
@@ -56,10 +56,10 @@
       "artist": "Foo Fighters"
     },
     {
-      "id": "0j0Xae7CpwZHoC1QFhIpFb",
-      "uri": "spotify:track:0j0Xae7CpwZHoC1QFhIpFb",
-      "name": "Bottle",
-      "artist": "Remi Wolf"
+      "id": "0UtVZ50YHxD9iKDkZDBg4F",
+      "uri": "spotify:track:0UtVZ50YHxD9iKDkZDBg4F",
+      "name": "Brodie Lee",
+      "artist": "Westside Gunn"
     }
   ]
 }
