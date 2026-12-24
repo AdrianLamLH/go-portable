@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:30:14.966Z",
+  "updatedAt": "2026-12-24T15:25:57.456Z",
   "topTracks": [
     {
       "id": "3MshXF4YQRoFw82plcsUge",
@@ -12,6 +12,12 @@
       "uri": "spotify:track:0AYECTSiSlE8sQtGKypxx2",
       "name": "Clementine",
       "artist": "Elliott Smith"
+    },
+    {
+      "id": "1rZwErCP5LysQl7b7OIn5q",
+      "uri": "spotify:track:1rZwErCP5LysQl7b7OIn5q",
+      "name": "Comedy Show",
+      "artist": "Lennon Stella"
     },
     {
       "id": "4KROoGIaPaR1pBHPnR3bwC",
@@ -50,16 +56,10 @@
       "artist": "Foo Fighters"
     },
     {
-      "id": "3mprRuqiYlOhhVJVdS7gzo",
-      "uri": "spotify:track:3mprRuqiYlOhhVJVdS7gzo",
-      "name": "Northern & Roozy",
-      "artist": "The Purist, Action Bronson"
-    },
-    {
-      "id": "6fL8iaSdwmSTQiUv9K6L4h",
-      "uri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
-      "name": "Faneto",
-      "artist": "Chief Keef"
+      "id": "07S8HHdqPWp7YOR76m4grT",
+      "uri": "spotify:track:07S8HHdqPWp7YOR76m4grT",
+      "name": "If She'll Let Me",
+      "artist": "Lennon Stella"
     }
   ]
 }
